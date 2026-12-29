@@ -1,6 +1,7 @@
 {
   "rewrites": [
-    { "source": "/(.*)", "destination": "/" }
+    { "source": "/:page(contactame|presentacion|esclavas-vips|esclavas-buscan-amo|sumision-online|condiciones|privacidad|blog)", "destination": "/:page.html" },
+    { "source": "/blog/:slug([a-z0-9-]+)", "destination": "/blog/:slug.html" }
   ],
   "redirects": [
     { "source": "/inicio", "destination": "/", "permanent": true },
@@ -8,7 +9,8 @@
     { "source": "/index.html", "destination": "/", "permanent": true },
 
     { "source": "/contacto", "destination": "/contactame", "permanent": true },
-    { "source": "/esclava-busca-amo", "destination": "/esclava-buscan-amo", "permanent": true },
+    { "source": "/esclava-busca-amo", "destination": "/esclavas-buscan-amo", "permanent": true },
+    { "source": "/esclava-buscan-amo", "destination": "/esclavas-buscan-amo", "permanent": true },
     { "source": "/esclavas-vip", "destination": "/esclavas-vips", "permanent": true },
     { "source": "/sumision", "destination": "/sumision-online", "permanent": true }
   ],

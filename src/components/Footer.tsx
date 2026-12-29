@@ -19,7 +19,7 @@ const Footer = () => {
         
         <div className="border-t border-gray-800 pt-6 flex flex-col md:flex-row justify-between items-center">
           <p className="text-sm text-gray-400 mb-4 md:mb-0">
-            © 2025 Amo Dominante Madrid | Terms, Privacy | <Link to="/disclaimer" className="underline">Disclaimer</Link>
+            © 2025 Amo Dominante Madrid | <Link to="/condiciones" className="underline">Condiciones de uso</Link> | <Link to="/privacidad" className="underline">Privacidad</Link>
           </p>
           
           <div className="flex gap-4">
